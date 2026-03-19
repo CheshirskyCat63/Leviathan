@@ -1,0 +1,73 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/core",
+    "crates/protocol",
+    "crates/config",
+    "crates/cli",
+    "crates/macros",
+    "crates/shell",
+    "crates/hints",
+    "crates/router",
+    "crates/memory",
+    "crates/engine-binding",
+    "crates/runtime-contract",
+    "crates/world",
+    "crates/scheduler",
+    "crates/telemetry",
+    "crates/executor",
+    "crates/adapter",
+    "adapters/engene",
+    "apps/init",
+    "apps/contracts",
+    "apps/schedule",
+    "apps/storage",
+    "apps/trace",
+    "apps/bench",
+    "apps/alloc",
+    "apps/laws",
+    "apps/determinism",
+    "apps/bridge",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+authors = ["Leviathan Team"]
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/leviathan/leviathan"
+
+[workspace.dependencies]
+# Core internal crates
+leviathan-core = { path = "crates/core" }
+leviathan-protocol = { path = "crates/protocol" }
+leviathan-config = { path = "crates/config" }
+leviathan-cli = { path = "crates/cli" }
+leviathan-macros = { path = "crates/macros" }
+leviathan-shell = { path = "crates/shell" }
+leviathan-hints = { path = "crates/hints" }
+leviathan-router = { path = "crates/router" }
+leviathan-memory = { path = "crates/memory" }
+leviathan-engine-binding = { path = "crates/engine-binding" }
+engene-runtime-contract = { path = "crates/runtime-contract" }
+engene-world = { path = "crates/world" }
+engene-scheduler = { path = "crates/scheduler" }
+engene-telemetry = { path = "crates/telemetry" }
+engene-executor = { path = "crates/executor" }
+ecr-host-adapter = { path = "crates/adapter" }
+
+# Adapter crates
+leviathan-engene-adapter = { path = "adapters/engene" }
+
+# App crates
+leviathan-init = { path = "apps/init" }
+leviathan-contracts = { path = "apps/contracts" }
+leviathan-schedule = { path = "apps/schedule" }
+leviathan-storage = { path = "apps/storage" }
+leviathan-trace = { path = "apps/trace" }
+leviathan-bench = { path = "apps/bench" }
+leviathan-alloc = { path = "apps/alloc" }
+leviathan-laws = { path = "apps/laws" }
+leviathan-determinism = { path = "apps/determinism" }
+leviathan-bridge = { path = "apps/bridge" }
+

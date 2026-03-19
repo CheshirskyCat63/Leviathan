@@ -1,0 +1,45 @@
+# Build artifacts
+/target/
+**/*.rs.bk
+
+# IDE
+/.idea/
+/.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+logs/
+
+# Temporary
+/tmp/
+*.tmp
+*.temp
+
+# Coverage
+/coverage/
+*.profraw
+*.profdata
+lcov.info
+
+# Documentation builds
+/doc/
+
+# Test artifacts
+/test-results/
+/benchmark-results/
+
+# Leviathan specific
+/.leviathan/cache/
+/.leviathan/tmp/
+/.leviathan/logs/

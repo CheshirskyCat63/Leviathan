@@ -1,0 +1,13 @@
+[package]
+name = "leviathan-cli"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[dependencies]
+leviathan-core = { workspace = true }
+leviathan-shell = { workspace = true }
+leviathan-router = { workspace = true }
+
+[dev-dependencies]

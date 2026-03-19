@@ -1,0 +1,16 @@
+[package]
+name = "engene-executor"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[features]
+default = []
+
+[dependencies]
+engene-runtime-contract = { path = "../runtime-contract" }
+engene-scheduler = { path = "../scheduler" }
+
+[dev-dependencies]
+engene-telemetry = { path = "../telemetry" }

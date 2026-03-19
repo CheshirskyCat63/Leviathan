@@ -1,0 +1,13 @@
+[package]
+name = "leviathan-engene-adapter"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[dependencies]
+leviathan-core = { workspace = true }
+leviathan-protocol = { workspace = true }
+leviathan-engine-binding = { workspace = true }
+
+[dev-dependencies]

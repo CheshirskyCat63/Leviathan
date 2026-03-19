@@ -1,0 +1,12 @@
+[package]
+name = "engene-world"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[dependencies]
+engene-runtime-contract = { path = "../runtime-contract" }
+
+[dev-dependencies]
+leviathan-macros = { path = "../macros" }

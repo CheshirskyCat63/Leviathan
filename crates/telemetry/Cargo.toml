@@ -1,0 +1,18 @@
+[package]
+name = "engene-telemetry"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[features]
+default = []
+diagnostic = []
+
+[dependencies]
+engene-runtime-contract = { path = "../runtime-contract" }
+engene-scheduler = { path = "../scheduler" }
+
+[dev-dependencies]
+leviathan-macros = { path = "../macros" }
+engene-world = { path = "../world" }

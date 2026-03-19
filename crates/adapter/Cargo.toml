@@ -1,0 +1,16 @@
+[package]
+name = "ecr-host-adapter"
+version = "0.1.0"
+edition = "2021"
+authors = ["NLP-Core-Team"]
+license = "MIT"
+description = "Host Adapter for ECR - generic Rust host integration"
+
+[dependencies]
+engene-runtime-contract = { path = "../runtime-contract" }
+bitflags = "2.4"
+
+[dev-dependencies]
+
+[features]
+default = []
